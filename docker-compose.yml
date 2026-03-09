@@ -1,0 +1,22 @@
+services:
+
+  user-service:
+    build: ./User
+    ports:
+      - "4001:4001"
+    env_file:
+      - ./User/.env
+    
+  product-service:
+    build: ./Product
+    ports:
+      - "4002:4002"
+    env_file:
+      - ./Product/.env
+
+  order-service:
+    build: ./Order
+    ports:
+      - "4003:4003"
+    env_file:
+      - ./Order/.env
